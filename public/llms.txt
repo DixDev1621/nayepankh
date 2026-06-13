@@ -1,0 +1,16 @@
+# NayePankh Foundation
+
+> Empowering students through learning, innovation, and opportunities with AI-powered career tools, internships, and mentorship.
+
+## Pages
+- [Home](/): Overview and impact
+- [About Us](/about): Mission, vision, team
+- [Internships](/internships): Internship categories and applications
+- [AI Career Guidance](/career-guidance): AI-powered career path generator
+- [AI Mentor](/mentor): 24/7 AI student mentor chat
+- [Courses](/courses): Learning resources and tracks
+- [Events](/events): Workshops, webinars, hackathons
+- [Success Stories](/stories): Student outcomes
+- [Blog](/blog): Articles on career, AI, learning
+- [Contact](/contact): Get in touch
+- [FAQ](/faq): Common questions
